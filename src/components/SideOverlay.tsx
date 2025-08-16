@@ -1,0 +1,1 @@
+interface SideOverlayProps {}const SideOverlay: React.FC<SideOverlayProps> = () => {return (<div className="side-overlay"></div>);};export default SideOverlay;
